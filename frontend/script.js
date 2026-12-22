@@ -1,6 +1,6 @@
-const PRODUCT_API = "http://YOUR_EC2_PUBLIC_IP:5001";
-const CART_API = "http://YOUR_EC2_PUBLIC_IP:5002";
-const ORDER_API = "http://YOUR_EC2_PUBLIC_IP:5003";
+const PRODUCT_API = "http://13.60.62.5:5001";
+const CART_API = "http://13.60.62.5:5002";
+const ORDER_API = "http://13.60.62.5:5003";
 
 let cart = [];
 
